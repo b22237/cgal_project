@@ -25,10 +25,10 @@ By applying **Tipsify** (a cache-oblivious vertex reordering algorithm with a FI
 * **deerhead\_memory\_trajectory.png**: Generated 3D plot comparing cache thrashing vs. localized spatial traversal.  
 * **deerhead\_speedup.png**: Generated bar chart displaying execution times and speedup multipliers.
 
-## **🔬 Component Breakdown**
+## **Component Breakdown**
 
 ### **1\. C++ Kernel & Benchmarking (tipsify.cpp / exp\_2)**
-
+https://share.gemini.google/de7t5wqwo8S0
 * **TipsifyOptimizer**: Implements Martin Isenburg's Tipsify algorithm. Re-indexes face vertex indices based on FIFO cache size ![][image1] (default ![][image2]) and vertex valence degree ![][image3].  
   * Priority calculation rule:  
     ![][image4]  
