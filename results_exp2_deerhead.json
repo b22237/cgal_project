@@ -1,0 +1,168 @@
+--- Loading deerhead.obj ---
+Successfully loaded mesh with 181850 vertices and 239720 triangles.
+
+--- Exporting 3D Meshes for Visual Comparison ---
+Saved: deer_result_random.obj
+Saved: deer_result_tipsify.obj
+
+--- Starting Google Benchmark (5-Run Average) ---
+{
+  "context": {
+    "date": "2026-07-30T19:38:05+05:30",
+    "host_name": "preet-savalia-Latitude-E7470",
+    "executable": "./exp_2_deerhead",
+    "num_cpus": 4,
+    "mhz_per_cpu": 2800,
+    "cpu_scaling_enabled": true,
+    "caches": [
+      {
+        "type": "Data",
+        "level": 1,
+        "size": 32768,
+        "num_sharing": 2
+      },
+      {
+        "type": "Instruction",
+        "level": 1,
+        "size": 32768,
+        "num_sharing": 2
+      },
+      {
+        "type": "Unified",
+        "level": 2,
+        "size": 262144,
+        "num_sharing": 2
+      },
+      {
+        "type": "Unified",
+        "level": 3,
+        "size": 3145728,
+        "num_sharing": 4
+      }
+    ],
+    "load_avg": [3.19873,3.48828,3.01758],
+    "library_build_type": "debug"
+  },
+  "benchmarks": [
+    {
+      "name": "BM_Simplification_Randomized/repeats:5_mean",
+      "family_index": 0,
+      "per_family_instance_index": 0,
+      "run_name": "BM_Simplification_Randomized/repeats:5",
+      "run_type": "aggregate",
+      "repetitions": 5,
+      "threads": 1,
+      "aggregate_name": "mean",
+      "aggregate_unit": "time",
+      "iterations": 5,
+      "real_time": 5.5636977301994193e+03,
+      "cpu_time": 5.4763171342000023e+03,
+      "time_unit": "ms"
+    },
+    {
+      "name": "BM_Simplification_Randomized/repeats:5_median",
+      "family_index": 0,
+      "per_family_instance_index": 0,
+      "run_name": "BM_Simplification_Randomized/repeats:5",
+      "run_type": "aggregate",
+      "repetitions": 5,
+      "threads": 1,
+      "aggregate_name": "median",
+      "aggregate_unit": "time",
+      "iterations": 5,
+      "real_time": 5.6255167879990040e+03,
+      "cpu_time": 5.5534458440000026e+03,
+      "time_unit": "ms"
+    },
+    {
+      "name": "BM_Simplification_Randomized/repeats:5_stddev",
+      "family_index": 0,
+      "per_family_instance_index": 0,
+      "run_name": "BM_Simplification_Randomized/repeats:5",
+      "run_type": "aggregate",
+      "repetitions": 5,
+      "threads": 1,
+      "aggregate_name": "stddev",
+      "aggregate_unit": "time",
+      "iterations": 5,
+      "real_time": 2.8398818898700023e+02,
+      "cpu_time": 1.9957932986880476e+02,
+      "time_unit": "ms"
+    },
+    {
+      "name": "BM_Simplification_Randomized/repeats:5_cv",
+      "family_index": 0,
+      "per_family_instance_index": 0,
+      "run_name": "BM_Simplification_Randomized/repeats:5",
+      "run_type": "aggregate",
+      "repetitions": 5,
+      "threads": 1,
+      "aggregate_name": "cv",
+      "aggregate_unit": "percentage",
+      "iterations": 5,
+      "real_time": 5.1043065737653083e-02,
+      "cpu_time": 3.6444078196716766e-02,
+      "time_unit": "ms"
+    },
+    {
+      "name": "BM_Simplification_Tipsify/repeats:5_mean",
+      "family_index": 1,
+      "per_family_instance_index": 0,
+      "run_name": "BM_Simplification_Tipsify/repeats:5",
+      "run_type": "aggregate",
+      "repetitions": 5,
+      "threads": 1,
+      "aggregate_name": "mean",
+      "aggregate_unit": "time",
+      "iterations": 5,
+      "real_time": 4.5793163480000658e+03,
+      "cpu_time": 4.5400419389999979e+03,
+      "time_unit": "ms"
+    },
+    {
+      "name": "BM_Simplification_Tipsify/repeats:5_median",
+      "family_index": 1,
+      "per_family_instance_index": 0,
+      "run_name": "BM_Simplification_Tipsify/repeats:5",
+      "run_type": "aggregate",
+      "repetitions": 5,
+      "threads": 1,
+      "aggregate_name": "median",
+      "aggregate_unit": "time",
+      "iterations": 5,
+      "real_time": 4.4919063649995223e+03,
+      "cpu_time": 4.4881595419999985e+03,
+      "time_unit": "ms"
+    },
+    {
+      "name": "BM_Simplification_Tipsify/repeats:5_stddev",
+      "family_index": 1,
+      "per_family_instance_index": 0,
+      "run_name": "BM_Simplification_Tipsify/repeats:5",
+      "run_type": "aggregate",
+      "repetitions": 5,
+      "threads": 1,
+      "aggregate_name": "stddev",
+      "aggregate_unit": "time",
+      "iterations": 5,
+      "real_time": 1.9432031773150806e+02,
+      "cpu_time": 1.4479670792972257e+02,
+      "time_unit": "ms"
+    },
+    {
+      "name": "BM_Simplification_Tipsify/repeats:5_cv",
+      "family_index": 1,
+      "per_family_instance_index": 0,
+      "run_name": "BM_Simplification_Tipsify/repeats:5",
+      "run_type": "aggregate",
+      "repetitions": 5,
+      "threads": 1,
+      "aggregate_name": "cv",
+      "aggregate_unit": "percentage",
+      "iterations": 5,
+      "real_time": 4.2434351104914156e-02,
+      "cpu_time": 3.1893253382944714e-02,
+      "time_unit": "ms"
+    }
+  ]
+}
